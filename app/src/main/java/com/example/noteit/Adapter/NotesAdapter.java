@@ -22,12 +22,12 @@ public class NotesAdapter extends RecyclerView.Adapter<NotesAdapter.notesViewhol
     MainActivity mainActivity;
     List<Notes> notes;
     List<Notes> allNotesItem;
-    public NotesAdapter(MainActivity mainActivity, List<Notes> notes) {
+  /*  public NotesAdapter(MainActivity mainActivity, List<Notes> notes) {
         this.mainActivity = mainActivity;
         this.notes = notes;
         allNotesItem = new ArrayList<>(notes)
 
-    }
+    } */
 
     @NonNull
     @Override
