@@ -43,25 +43,24 @@ public class MainActivity extends AppCompatActivity {
 
         notesViewModel.getAllNotes.observe(this,notes -> {
             notesRecycler.setLayoutManager(new StaggeredGridLayoutManager(2,StaggeredGridLayoutManager.VERTICAL));
-            adapter = new NotesAdapter(MainActivity.this ,notes);
+            adapter = new NotesAdapter(MainActivity.this,notes);
             notesRecycler.setAdapter(adapter);
 
         });
 
     }
 
-    @Override
+   @Override
     public boolean onCreateOptionsMenu(@NonNull Menu menu) {
-
         getMenuInflater().inflate(R.menu.search_notes,menu);
         MenuItem menuItem = menu.findItem(R.id.app_bar_search);
-        SearchView searchView =(SearchView)menuItem.getActionView();
+       SearchView searchView =(SearchView)menuItem.getActionView();
         searchView.setQueryHint("Search Notes...");
         searchView.setOnQueryTextFocusChangeListener(new View.OnFocusChangeListener() {
             @Override
             public void onFocusChange(View view, boolean b) {
 
-            }
+           }
         });
         return super.onCreateOptionsMenu(menu);
     }
